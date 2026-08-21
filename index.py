@@ -58,4 +58,4 @@ print(df_irirs.head())
 print("Classes: ")
 
 for i, nome in enumerate(iris.target_names):
-    print(i, "=", nome)
+   print(i, "=", nome)
